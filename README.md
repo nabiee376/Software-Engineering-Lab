@@ -11,3 +11,6 @@ AASTU
 
 ## Department
 Software Engineering
+## Lab Progress
+Lab 1: Git and GitHub
+Learning how to create branches, commits and pull requests.
